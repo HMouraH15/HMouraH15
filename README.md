@@ -13,7 +13,7 @@ Engenheira de Software Back-end com **3+ anos de experiência** construindo APIs
 
 - **Back-end:** Node.js · NestJS · TypeScript · JavaScript · Express · APIs REST · Microsserviços
 - **Bancos de Dados & ORM:** PostgreSQL · MySQL · MongoDB · Prisma
-- **Cloud & DevOps:** AWS (ECS Fargate, Lambda, ECR, ALB, Secrets Manager) · Docker · Terraform · CI/CD (Bitbucket Pipelines / GitHub Actions) · Git
+- **Cloud & DevOps:** AWS (ECS Fargate, Lambda, ECR, ALB, Secrets Manager) · Docker · CI/CD (Bitbucket Pipelines / GitHub Actions) · Git · *noções de Terraform*
 - **Qualidade & Documentação:** Jest · Bruno (testes automatizados de API) · Swagger / OpenAPI · Clean Code · SOLID
 - **Front-end & IA Aplicada:** React · TypeScript · GitHub Copilot · Claude · Cursor
 - **Em aprofundamento contínuo:** Microsoft Azure (AZ-900 / DP-900) · Engenharia de Dados (SQL Analítico, Python, PySpark & Databricks)
@@ -23,7 +23,7 @@ Engenheira de Software Back-end com **3+ anos de experiência** construindo APIs
 ### 🚀 Destaques de Engenharia
 
 - **Arquitetura Back-end & Segurança:** desenvolvimento de fluxos críticos de cadastro, verificação multicanal (e-mail/SMS), gestão de sessão e integrações entre múltiplos microsserviços.
-- **Cloud & Infraestrutura como Código:** liderança técnica na migração de serviços produtivos de **AWS Lambda → ECS Fargate** com **Docker, Terraform e CI/CD**.
+- **Cloud & Entrega Contínua:** atuação na migração de serviço produtivo de **AWS Lambda → ECS Fargate** com **Docker, pipelines de CI/CD e apoio em infraestrutura (Terraform)**.
 - **Qualidade de APIs:** estruturação de suítes automatizadas (**98 requisições no Bruno** cobrindo DEV/HML/PRD) e contratos vivos em **Swagger/OpenAPI**.
 - **Reconhecimento:** 🏆 **2º lugar no CPTM Experience 2026**.
 
@@ -39,7 +39,7 @@ Engenheira de Software Back-end com **3+ anos de experiência** construindo APIs
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
+![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
 ![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
