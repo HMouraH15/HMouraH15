@@ -35,8 +35,7 @@ Engenheira de Software Back-end com **3+ anos de experiência** construindo APIs
 |---------|-------|-----------|
 | [**dataflow-academy**](https://github.com/HMouraH15/dataflow-academy) | `NestJS` `TypeScript` `Prisma` `PostgreSQL` `JWT` `Docker` `Jest` | Plataforma Full-Stack de estudos (Azure + Databricks) com autenticação JWT, progresso idempotente, algoritmo SRS, motor de Insights, Swagger e coleção Bruno. |
 | [**drinksstop-delivery**](https://github.com/HMouraH15/drinksstop-delivery) | `NestJS` `TypeScript` `Prisma` `PostgreSQL` `RBAC` `IA` `Docker` | Sistema mobile-first de gestão de adega delivery & retirada com RBAC Admin/Funcionárias, separação Caixa x Bolso, alerta Teto MEI, leitor de grupo WhatsApp com IA e Consultora de Negócios. |
-
----
+| [**lume-finance-ai**](https://github.com/HMouraH15/lume-finance-ai) | `NestJS` `TypeScript` `Prisma` `PostgreSQL` `Multi-Agents IA` `Docker` | Secretária financeira pessoal 100% gratuita com 4 Agentes de IA (Chat natural, Sentinel de duplicidades, Plano de Ação 30/60/90d para sair do vermelho/hábitos e Guia de Corretoras Taxa Zero). |
 
 ### 💻 Tecnologias & Ferramentas
 
